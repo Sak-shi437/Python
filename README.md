@@ -19,6 +19,8 @@ Decorators (with and without arguments). Used for retry logic, logging and tool 
 OOP: classes, inheritance, __init__, __str__/__repr__, dunder methods, @property, @classmethod vs @staticmethod, abstract classes
 Shallow vs deep copy
 is vs ==, and how Python memory management works (reference counting, garbage collection)
+
+
 Tier 2: Very important for GenAI and agentic AI roles
 Async programming: asyncio, async/await, event loop, gather, concurrency vs parallelism. This is crucial because agents make many parallel LLM and tool calls
 Type hints and Pydantic: structured outputs, tool/function schemas, validation. Almost all modern LLM frameworks rely on this
@@ -29,12 +31,16 @@ Multithreading vs multiprocessing vs asyncio, the GIL, and when to use which
 Error handling and logging in production-style code
 Environment and packaging: virtual environments, pip, requirements.txt/pyproject.toml, env variables and secrets
 File and data handling: reading PDFs, CSVs and text, chunking logic, regex (re module). Useful for RAG preprocessing
+
+
 Tier 3: ML-specific Python
 NumPy: broadcasting, vectorization, indexing and slicing, reshaping
 Pandas: groupby, merge/join, handling missing values, apply vs vectorized operations
 PyTorch basics: tensors, autograd, nn.Module, training loop, Dataset/DataLoader
 scikit-learn: pipelines, train/test split, cross-validation, metrics
 Memory-efficient practices: batching, generators for large data
+
+
 Tier 4: Good to know 
 Metaclasses, descriptors (rarely, but they come up in senior-style questions)
 __slots__, functools (lru_cache, partial, wraps), itertools, collections (defaultdict, Counter, deque)
